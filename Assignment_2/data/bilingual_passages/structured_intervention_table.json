@@ -1,0 +1,50 @@
+{
+  "table_metadata": {
+    "table_id": "HT001",
+    "pdf_page": 32,
+    "title": "Priority intervention packages for NCSAP",
+    "delivery_levels": [
+      "Community",
+      "PHC facility",
+      "Referral facility"
+    ],
+    "note": "The intervention tables continue across PDF pages 32–35. An X in the original table indicates a delivery level."
+  },
+  "intervention_rows": [
+    {
+      "intervention": "Early initiation of breastfeeding within 1 hour of birth",
+      "community": true,
+      "phc_facility": true,
+      "referral_facility": true,
+      "pdf_page": 32
+    },
+    {
+      "intervention": "Provision of routine childhood immunisation",
+      "community": true,
+      "phc_facility": true,
+      "referral_facility": true,
+      "pdf_page": 33
+    },
+    {
+      "intervention": "Case management of childhood diarrhoea (Low Osmolar ORS + Zinc tabs)",
+      "community": true,
+      "phc_facility": true,
+      "referral_facility": true,
+      "pdf_page": 34
+    },
+    {
+      "intervention": "Scale up Oral Rehydration Therapy (ORT) corners for managing dehydration",
+      "community": true,
+      "phc_facility": true,
+      "referral_facility": false,
+      "pdf_page": 34
+    },
+    {
+      "intervention": "Home visits",
+      "community": true,
+      "phc_facility": true,
+      "referral_facility": true,
+      "pdf_page": 35
+    }
+  ]
+}

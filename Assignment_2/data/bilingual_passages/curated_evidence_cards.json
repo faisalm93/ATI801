@@ -1,0 +1,199 @@
+[
+  {
+    "evidence_id": "HC001",
+    "topic": "under-five mortality",
+    "pdf_page": 17,
+    "section": "2.1 Under-five Mortality Trends and Equity Gap",
+    "language": "English",
+    "claim": "Nigeria's under-five mortality rate was 110 deaths per 1,000 live births in 2023–24.",
+    "source_quote": "The under-5 mortality rate for the 5-year period preceding each NDHS has shown significant decline from 1990 to 2023-24 data with a decline from 193 deaths per 1,000 live births to 110 deaths per 1,000 live births.",
+    "search_terms": [
+      "under five mortality",
+      "under-five mortality",
+      "child mortality rate",
+      "U5MR",
+      "110 per 1000",
+      "deaths per 1000 live births",
+      "mortality in Nigeria"
+    ]
+  },
+  {
+    "evidence_id": "HC002",
+    "topic": "under-five mortality target",
+    "pdf_page": 29,
+    "section": "4.1.5 Targets",
+    "language": "English",
+    "claim": "The plan targets reducing under-five mortality to 70 per 1,000 live births by 2029.",
+    "source_quote": "Reduce Under-five mortality rate (deaths among children under -five per 1000 live births) from 110 per 1000 live birth in 2023-24 to 70 per 1000 live birth by 2029",
+    "search_terms": [
+      "under-five mortality target",
+      "2029 mortality target",
+      "70 per 1000",
+      "child survival target",
+      "U5MR target"
+    ]
+  },
+  {
+    "evidence_id": "HC003",
+    "topic": "causes of child mortality",
+    "pdf_page": 18,
+    "section": "2.2 Causes of Under-five Mortality",
+    "language": "English",
+    "claim": "Malaria and diarrhoea are the two leading causes of death among children aged 1–59 months in the cited 2019 VASA study.",
+    "source_quote": "In children aged 1-59 months, malaria and diarrhea were the top two causes of death while pneumonia and meningitis were other major causes.",
+    "search_terms": [
+      "causes of under-five deaths",
+      "causes of child mortality",
+      "malaria",
+      "diarrhoea",
+      "diarrhea",
+      "pneumonia",
+      "meningitis",
+      "2019 VASA"
+    ]
+  },
+  {
+    "evidence_id": "HC004",
+    "topic": "neonatal mortality causes",
+    "pdf_page": 18,
+    "section": "2.2 Causes of Under-five Mortality",
+    "language": "English",
+    "claim": "The plan identifies infections, intrapartum injuries, jaundice and prematurity among leading causes of neonatal deaths.",
+    "source_quote": "In the neonates, infections (sepsis, pneumonia and meningitis) were the leading causes of death followed by intrapartum injuries (birth asphyxia, birth trauma) as well as jaundice and prematurity.",
+    "search_terms": [
+      "neonatal deaths",
+      "newborn mortality",
+      "neonatal causes",
+      "sepsis",
+      "birth asphyxia",
+      "birth trauma",
+      "jaundice",
+      "prematurity",
+      "newborn infections"
+    ]
+  },
+  {
+    "evidence_id": "HC005",
+    "topic": "diarrhoea intervention target",
+    "pdf_page": 29,
+    "section": "4.1.5 Targets",
+    "language": "English",
+    "claim": "The plan targets increasing the proportion of children with diarrhoea receiving ORS, zinc and continued-feeding counselling from 16.3% to 56.8% by 2029.",
+    "source_quote": "Increase percentage of children with diarrhoea who received both ORS, zinc and counsel on continued feeding from 16.3% in 2023-24 to 56.8% by 2029",
+    "search_terms": [
+      "diarrhoea intervention",
+      "diarrhea intervention",
+      "ORS",
+      "oral rehydration salts",
+      "zinc",
+      "continued feeding",
+      "diarrhoea target",
+      "56.8 percent",
+      "16.3 percent"
+    ]
+  },
+  {
+    "evidence_id": "HC006",
+    "topic": "diarrhoea case management",
+    "pdf_page": 34,
+    "section": "Table 3. Priority intervention packages for NCSAP",
+    "language": "English",
+    "claim": "The intervention table lists low-osmolarity ORS and zinc tablets for case management of childhood diarrhoea.",
+    "source_quote": "Case management of diarrhea (Low Osmolar ORS + Zinc tabs)",
+    "search_terms": [
+      "diarrhoea treatment in the plan",
+      "diarrhea management",
+      "case management of diarrhoea",
+      "case management of diarrhea",
+      "low osmolar ORS",
+      "zinc tablets",
+      "ORS and zinc"
+    ]
+  },
+  {
+    "evidence_id": "HC007",
+    "topic": "dehydration intervention",
+    "pdf_page": 34,
+    "section": "Table 3. Priority intervention packages for NCSAP",
+    "language": "English",
+    "claim": "The plan includes scaling up oral rehydration therapy corners for managing dehydration.",
+    "source_quote": "Scale up Oral Rehydration Therapy (ORT) corners for managing dehydration",
+    "search_terms": [
+      "dehydration",
+      "oral rehydration therapy",
+      "ORT corners",
+      "rehydration",
+      "diarrhoea dehydration"
+    ]
+  },
+  {
+    "evidence_id": "HC008",
+    "topic": "immunisation coverage",
+    "pdf_page": 18,
+    "section": "Immunisation coverage",
+    "language": "English",
+    "claim": "Basic vaccination coverage among children aged 12–23 months increased from 29% in 1990 to 39% in 2023–24.",
+    "source_quote": "There is some improvement in immunization coverage over the years in Nigeria from 29% in 1990 to 39% in 2023-24 for children age 12-23 months who received all basic vaccinations.",
+    "search_terms": [
+      "immunisation",
+      "immunization",
+      "vaccination coverage",
+      "basic vaccinations",
+      "zero dose",
+      "12-23 months"
+    ]
+  },
+  {
+    "evidence_id": "HC009",
+    "topic": "intervention delivery levels",
+    "pdf_page": 32,
+    "section": "Table 3. Priority intervention packages for NCSAP",
+    "language": "English",
+    "claim": "The plan identifies Community, PHC facility and Referral facility as its three levels of intervention delivery.",
+    "source_quote": "Levels of Delivery: Community; PHC facility; Referral facility",
+    "search_terms": [
+      "levels of delivery",
+      "intervention delivery levels",
+      "community",
+      "PHC facility",
+      "primary health care",
+      "referral facility",
+      "service delivery levels"
+    ]
+  },
+  {
+    "evidence_id": "HC010",
+    "topic": "community health services",
+    "pdf_page": 24,
+    "section": "Community-based health interventions",
+    "language": "English",
+    "claim": "The plan discusses Community Health Influencers, Promoters and Services (CHIPS) as part of strengthening primary healthcare and community-based interventions.",
+    "source_quote": "Community Health Influencers, Promoters and Services (CHIPS)",
+    "search_terms": [
+      "community health services",
+      "CHIPS",
+      "community-based interventions",
+      "community health workers",
+      "primary healthcare",
+      "PHC"
+    ]
+  },
+  {
+    "evidence_id": "HC011",
+    "topic": "data-driven decision making",
+    "pdf_page": 31,
+    "section": "4.2.6 Data-driven approach for Evidence Based Decisions",
+    "language": "English",
+    "claim": "The plan recommends data systems, knowledge management and digital health to support evidence-based decisions.",
+    "source_quote": "Investments in data systems, knowledge management and digital health should be prioritized in the resource mobilization plan.",
+    "search_terms": [
+      "data-driven approach",
+      "evidence-based decisions",
+      "data systems",
+      "digital health",
+      "knowledge management",
+      "monitoring",
+      "accountability"
+    ]
+  }
+]
