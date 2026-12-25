@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints and large files
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Private credentials
+*.pem
+secrets.json
